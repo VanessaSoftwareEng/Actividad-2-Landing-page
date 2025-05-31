@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Circo Hermanos Gasca</title>
+  
+  <!-- Hoja de estilos -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Ícono de pestaña -->
+  <link rel="shortcut icon" href="Icono.png" type="image/png">
+</head>
+
+<body>
+  <!-- Encabezado fijo con logo y nombre -->
+  <header>
+    <div class="header-content">
+      <img src="Logo.png" alt="Logo Circo Hermanos Gasca">
+      <h1>🎪 Circo Hermanos Gasca</h1>
+    </div>
+  </header>
+
+  <!-- Navegación con imágenes decorativas y enlaces -->
+  <nav>
+    <img src="Bienvenidos.png" alt="Bienvenidos" class="nav-img">
+    <img src="Circo.png" alt="Circo" class="nav-img">
+    <img src="Circo2.jpeg" alt="Circo2" class="nav-img">
+    <br><br>
+    <a href="#registro">Registro</a>
+    <a href="#testimonios">Testimonios</a>
+  </nav>
+
+  <!-- Sección principal de bienvenida -->
+  <section class="hero">
+    <h2>¡Vive la magia del circo!</h2>
+    <a href="#registro" class="boton">Reserva tu lugar</a>
+  </section>
+
+  <!-- Sección de testimonios -->
+  <section id="testimonios">
+    <div class="testimonio">
+      <img src="1.jpeg" alt="Pedro">
+      <p>"¡Una experiencia inolvidable!." Pedro</p>
+    </div>
+    <div class="testimonio">
+      <img src="2.jpeg" alt="Ana">
+      <p>"El mejor show que he visto." Ana</p>
+    </div>
+    <div class="testimonio">
+      <img src="3.jpeg" alt="Luis">
+      <p>"Perfecto para toda la familia." Luis</p>
+    </div>
+  </section>
+
+  <!-- Formulario de registro -->
+  <section id="registro">
+    <form>
+      <input type="text" placeholder="Nombre completo" required>
+      <input type="email" placeholder="Correo electrónico" required>
+      <select required>
+        <option value="">Selecciona tu ticket</option>
+        <option>Palco VIP</option>
+        <option>Platea</option>
+        <option>Grada</option>
+      </select>
+      <button type="submit" class="boton">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>🎪 Circo Hermanos Gasca</p>
+  </footer>
+
+  <!-- Botón para cambiar a modo oscuro/claro -->
+  <button onclick="toggleDark()" class="boton" id="toggle-btn">Modo Oscuro</button>
+
+  <!-- Script para alternar el tema -->
+  <script>
+    function toggleDark() {
+      const root = document.documentElement;
+      const btn = document.getElementById('toggle-btn');
+      const isLight = root.dataset.theme === "light";
+      root.dataset.theme = isLight ? "dark" : "light";
+      btn.textContent = isLight ? "Modo Claro" : "Modo Oscuro";
+    }
+  </script>
+</body>
+</html>

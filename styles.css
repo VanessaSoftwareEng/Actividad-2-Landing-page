@@ -1,0 +1,176 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Variables para colores en modo claro */
+:root {
+  --background-color: #e76c6c;
+  --text-color: #000000;
+  --primary-color: #e63946;
+  --secondary-color: #f1faee;
+  --button-bg: #e63946;
+  --button-text: white;
+}
+
+/* Variables para colores en modo oscuro */
+:root[data-theme="dark"] {
+  --background-color: #121212;
+  --text-color: #f1f1f1;
+  --primary-color: #bb86fc;
+  --secondary-color: #1e1e1e;
+  --button-bg: #333;
+  --button-text: #f1f1f1;
+}
+
+/* Estilo general del cuerpo */
+body {
+  background: var(--background-color);
+  color: var(--text-color);
+  font-family: sans-serif;
+  padding-top: 120px;
+  padding-left: 20px;
+  padding-right: 20px;
+  text-align: center;
+}
+
+/* Encabezado fijo */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--background-color);
+  z-index: 1000;
+  padding: 20px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.header-content img {
+  width: 70px;
+  height: auto;
+}
+
+h1 {
+  font-size: 3rem;
+  margin: 0;
+  color: var(--text-color);
+}
+
+/* Imágenes decorativas en nav */
+.nav-img {
+  width: 200px;
+  height: auto;
+  margin: 10px;
+}
+
+/* Navegación */
+nav {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+nav a {
+  margin: 0 10px;
+  color: var(--text-color);
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+
+nav a:hover {
+  color: rgb(255, 132, 0);
+}
+
+/* Sección hero */
+.hero {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+/* Botones */
+.boton {
+  display: inline-block;
+  padding: 12px 24px;
+  background: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  cursor: pointer;
+  margin: 5px;
+  font-size: 1rem;
+}
+
+.boton:hover {
+  background-color: rgb(255, 132, 0);
+}
+
+/* Testimonios */
+.testimonio {
+  padding: 10px;
+  background: var(--secondary-color);
+  border-radius: 5px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.testimonio img {
+  width: 400px;
+  border-radius: 5px;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+/* Formulario */
+form {
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  font-size: 1rem;
+}
+
+/* Responsive: ajustes para pantallas pequeñas */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  .header-content {
+    flex-direction: column;
+  }
+
+  .header-content img {
+    width: 50px;
+  }
+
+  .nav-img {
+    width: 100%;
+  }
+
+  .testimonio img {
+    max-width: 80px;
+  }
+}
